@@ -1,0 +1,21 @@
+# deps
+node_modules/
+dist/
+build/
+.output/
+
+# env & secrets
+.env
+.env.*
+!.env.example
+
+# supabase local
+supabase/.branches/
+supabase/.temp/
+.supabase/
+
+# editor / os
+.DS_Store
+*.log
+.vscode/
+.idea/

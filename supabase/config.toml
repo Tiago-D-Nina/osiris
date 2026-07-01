@@ -1,0 +1,15 @@
+# Supabase config — projeto Zernio (standalone)
+# Preencher project_id após criar o projeto no Supabase: `supabase link --project-ref <ref>`
+project_id = "REPLACE_WITH_SUPABASE_PROJECT_REF"
+
+[db]
+# porta local do shadow db para `supabase db diff` (dev)
+port = 54322
+
+# ── Webhooks externos (verify_jwt = false) ──────────────────────────
+# Declarados aqui conforme F0-E6; as functions são adicionadas nas fases seguintes.
+[functions.zernio-webhook]
+verify_jwt = false
+
+[functions.evolution-webhook]
+verify_jwt = false
